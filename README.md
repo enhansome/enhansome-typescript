@@ -32,7 +32,7 @@
       * [Awesome](#awesome)
   * [TypeScript Starters/Boilerplates](#typescript-startersboilerplates)
   * [TypeScript Design patterns](#typescript-design-patterns)
-  * [TypeScript Real World Design Patterns](https://github.com/vahidvdn/realworld-design-patterns) ⭐ 331 | 🐛 3 | 🌐 TypeScript | 📅 2026-11-18
+  * [TypeScript Real World Design Patterns](https://github.com/vahidvdn/realworld-design-patterns) ⭐ 332 | 🐛 3 | 🌐 TypeScript | 📅 2026-11-18
   * [TypeScript Videos](#typescript-videos)
     * [Chinese](#chinese-1)
     * [English](#english-1)
@@ -67,7 +67,7 @@
 
 ### Features
 
-* [Microsoft - TypeScript 2.4 新特性一览](https://github.com/Microsoft/TypeScript/wiki/What's-new-in-TypeScript) ⭐ 111,938 | 🐛 5,323 | 🌐 Go | 📅 2026-11-28
+* [Microsoft - TypeScript 2.4 新特性一览](https://github.com/Microsoft/TypeScript/wiki/What's-new-in-TypeScript) ⭐ 111,946 | 🐛 5,326 | 🌐 Go | 📅 2026-11-28
 * [Neal1991 - 采用 Flow 以及 TypeScript](https://github.com/neal1991/articles-translator/blob/master/%E9%87%87%E7%94%A8Flow%E4%BB%A5%E5%8F%8ATypeScript.md) ⭐ 621 | 🐛 0 | 📅 2026-04-06
 * [蚂蚁金服数据体验技术团队 - TypeScript 体系调研报告](https://juejin.im/post/59c46bc86fb9a00a4636f939)
 * [Vilicvane - TypeScript 2.0 新特性一览](https://zhuanlan.zhihu.com/p/21629069)
@@ -229,7 +229,7 @@
 #### Guide
 
 * [sw-yx - react-typescript-cheatsheet](https://github.com/sw-yx/react-typescript-cheatsheet) ⭐ 47,087 | 🐛 0 | 🌐 TypeScript | 📅 2026-09-09
-* [piotrwitek - react-redux-typescript-guide](https://github.com/piotrwitek/react-redux-typescript-guide) ⭐ 13,251 | 🐛 100 | 🌐 TypeScript | 📅 2026-05-09
+* [piotrwitek - react-redux-typescript-guide](https://github.com/piotrwitek/react-redux-typescript-guide) ⭐ 13,252 | 🐛 100 | 🌐 TypeScript | 📅 2026-05-09
 * [labs42io - clean-code-typescript](https://labs42io.github.io/clean-code-typescript)
 
 #### Awesome
@@ -239,17 +239,17 @@
 
 ## TypeScript Starters/Boilerplates
 
-* [Kriasoft - React Starter Kit](https://github.com/kriasoft/react-starter-kit) ⭐ 23,727 | 🐛 13 | 🌐 TypeScript | 📅 2026-11-09
+* [Kriasoft - React Starter Kit](https://github.com/kriasoft/react-starter-kit) ⭐ 23,728 | 🐛 13 | 🌐 TypeScript | 📅 2026-11-09
 * [Microsoft - TypeScript-React-Starter](https://github.com/Microsoft/TypeScript-React-Starter) ⚠️ Archived
 * [Microsoft - TypeScript-Vue-Starter](https://github.com/Microsoft/TypeScript-Vue-Starter) ⚠️ Archived
 * [wmonk - create-react-app-typescript](https://github.com/wmonk/create-react-app-typescript) ⚠️ Archived
 * [bitjson - typescript-starter](https://github.com/bitjson/typescript-starter) ⭐ 3,538 | 🐛 34 | 🌐 TypeScript | 📅 2023-03-06
-* [w3tecch - express-typescript-boilerplate](https://github.com/w3tecch/express-typescript-boilerplate) ⭐ 3,409 | 🐛 97 | 🌐 TypeScript | 📅 2023-05-07
+* [w3tecch - express-typescript-boilerplate](https://github.com/w3tecch/express-typescript-boilerplate) ⭐ 3,411 | 🐛 97 | 🌐 TypeScript | 📅 2023-05-07
 * [jsynowiec - node-typescript-boilerplate](https://github.com/jsynowiec/node-typescript-boilerplate) ⭐ 2,963 | 🐛 0 | 🌐 TypeScript | 📅 2026-10-30
 * [Microsoft - TypeScript-Babel-Starter](https://github.com/Microsoft/TypeScript-Babel-Starter) ⚠️ Archived
 * [Microsoft - TypeScript-React-Native-Starter](https://github.com/Microsoft/TypeScript-React-Native-Starter) ⚠️ Archived
 * [rokoroku - react-redux-typescript-boilerplate](https://github.com/rokoroku/react-redux-typescript-boilerplate) ⭐ 1,187 | 🐛 39 | 🌐 TypeScript | 📅 2023-05-28
-* [Marve10s - better-fullstack](https://github.com/Marve10s/Better-Fullstack) ⭐ 830 | 🐛 2 | 🌐 TypeScript | 📅 2026-11-27 - End-to-end fullstack scaffolding across TypeScript, Rust, Python & Go — code ready for you or your AI agent.
+* [Marve10s - better-fullstack](https://github.com/Marve10s/Better-Fullstack) ⭐ 830 | 🐛 2 | 🌐 TypeScript | 📅 2026-11-29 - End-to-end fullstack scaffolding across TypeScript, Rust, Python & Go — code ready for you or your AI agent.
 * [Microsoft - TypeScript-WeChat-Starter](https://github.com/Microsoft/TypeScript-WeChat-Starter) ⚠️ Archived
 * [blove - typescript-express-starter](https://github.com/blove/typescript-express-starter) ⭐ 277 | 🐛 1 | 🌐 TypeScript | 📅 2018-05-28
 * [kamahl19 - react-starter](https://github.com/Kamahl19/react-starter) ⭐ 104 | 🐛 7 | 🌐 TypeScript | 📅 2026-03-01
@@ -342,7 +342,7 @@
 
 #### webpack
 
-* [TypeStrong - ts-loader](https://github.com/TypeStrong/ts-loader) ⭐ 3,482 | 🐛 74 | 🌐 TypeScript | 📅 2026-11-28
+* [TypeStrong - ts-loader](https://github.com/TypeStrong/ts-loader) ⭐ 3,482 | 🐛 85 | 🌐 TypeScript | 📅 2026-11-29
 * [s-panferov - awesome-typescript-loader](https://github.com/s-panferov/awesome-typescript-loader) ⚠️ Archived
 
 #### gulp
@@ -355,9 +355,9 @@
 
 #### compiler
 
-* [AssemblyScript - assemblyscript](https://github.com/AssemblyScript/assemblyscript) ⭐ 18,044 | 🐛 217 | 🌐 WebAssembly | 📅 2026-11-28
+* [AssemblyScript - assemblyscript](https://github.com/AssemblyScript/assemblyscript) ⭐ 18,045 | 🐛 217 | 🌐 WebAssembly | 📅 2026-11-29
 * [TypeStrong - ts-node](https://github.com/TypeStrong/ts-node) ⭐ 13,116 | 🐛 230 | 🌐 TypeScript | 📅 2024-07-18
-* [bcherny - json-schema-to-typescript](https://github.com/bcherny/json-schema-to-typescript) ⭐ 3,354 | 🐛 141 | 🌐 TypeScript | 📅 2026-09-07
+* [bcherny - json-schema-to-typescript](https://github.com/bcherny/json-schema-to-typescript) ⭐ 3,354 | 🐛 142 | 🌐 TypeScript | 📅 2026-09-07
 * [YousefED - typescript-json-schema](https://github.com/YousefED/typescript-json-schema) ⭐ 3,266 | 🐛 193 | 🌐 TypeScript | 📅 2026-07-14
 * [tsconfig.json Generator](https://draftkit.co/dev-launch-pack/tsconfig-generator.html) - Free browser tool that generates a ready-to-commit `tsconfig.json` from presets (React+Vite, Next.js, Node, Library) or custom options, including strict-mode flags, JSX, moduleResolution, path aliases, and composite/project references.
 
@@ -377,26 +377,26 @@
 
 ### Doc
 
-* [TypeStrong - typedoc](https://github.com/TypeStrong/typedoc) ⭐ 8,464 | 🐛 44 | 🌐 TypeScript | 📅 2026-07-13
+* [TypeStrong - typedoc](https://github.com/TypeStrong/typedoc) ⭐ 8,464 | 🐛 45 | 🌐 TypeScript | 📅 2026-07-13
 
 ### Data Structure
 
-* [dcodeIO - protobuf.js](https://github.com/dcodeIO/protobuf.js) ⭐ 10,612 | 🐛 112 | 🌐 JavaScript | 📅 2026-11-27
+* [dcodeIO - protobuf.js](https://github.com/dcodeIO/protobuf.js) ⭐ 10,613 | 🐛 112 | 🌐 JavaScript | 📅 2026-11-27
 * [basarat - typescript-collections](https://github.com/basarat/typescript-collections) ⭐ 1,205 | 🐛 12 | 🌐 TypeScript | 📅 2023-01-12
 * [samchon - tstl](https://github.com/samchon/tstl) ⭐ 630 | 🐛 4 | 🌐 TypeScript | 📅 2026-11-24
 * [smoren - itertools-ts](https://github.com/Smoren/itertools-ts) ⭐ 92 | 🐛 14 | 🌐 TypeScript | 📅 2026-08-18
 
 ### Database
 
-* [Typeorm - typeorm](https://github.com/typeorm/typeorm) ⭐ 36,683 | 🐛 778 | 🌐 TypeScript | 📅 2026-11-28
+* [Typeorm - typeorm](https://github.com/typeorm/typeorm) ⭐ 36,682 | 🐛 777 | 🌐 TypeScript | 📅 2026-11-29
   * [samchon - safe-typeorm](https://github.com/samchon/safe-typeorm) ⚠️ Archived
-* [MikroORM](https://github.com/mikro-orm/mikro-orm) ⭐ 9,279 | 🐛 29 | 🌐 TypeScript | 📅 2026-11-28
+* [MikroORM](https://github.com/mikro-orm/mikro-orm) ⭐ 9,279 | 🐛 24 | 🌐 TypeScript | 📅 2026-11-29
 * [RobinBuschmann - sequelize-typescript](https://github.com/RobinBuschmann/sequelize-typescript) ⭐ 2,833 | 🐛 263 | 🌐 TypeScript | 📅 2024-04-20
 
 ### Server
 
-* [kamilmysliwiec - nest](https://github.com/nestjs/nest) ⭐ 77,139 | 🐛 59 | 🌐 TypeScript | 📅 2026-11-28
-  * [samchon - nestia](https://github.com/samchon/nestia) ⭐ 2,182 | 🐛 6 | 🌐 TypeScript | 📅 2026-11-25
+* [kamilmysliwiec - nest](https://github.com/nestjs/nest) ⭐ 77,170 | 🐛 68 | 🌐 TypeScript | 📅 2026-11-28
+  * [samchon - nestia](https://github.com/samchon/nestia) ⭐ 2,183 | 🐛 6 | 🌐 TypeScript | 📅 2026-11-25
 * [welefen - thinkjs](https://github.com/thinkjs/thinkjs) ⭐ 5,261 | 🐛 174 | 🌐 JavaScript | 📅 2026-11-28
 * [samchon - tgrid](https://github.com/samchon/tgrid) ⭐ 167 | 🐛 2 | 🌐 TypeScript | 📅 2026-09-22
 * [samchon - mutex-server](https://github.com/samchon/mutex-server) ⭐ 32 | 🐛 3 | 🌐 TypeScript | 📅 2024-06-25
@@ -412,11 +412,11 @@
 
 ### CLI
 
-* [capcut-cli](https://github.com/renezander030/capcut-cli) ⭐ 1,264 | 🐛 2 | 🌐 JavaScript | 📅 2026-11-28
+* [capcut-cli](https://github.com/renezander030/capcut-cli) ⭐ 1,272 | 🐛 2 | 🌐 JavaScript | 📅 2026-11-29
 
 - [reflow](https://github.com/valtors/reflow) ⭐ 7 | 🐛 0 | 🌐 TypeScript | 📅 2026-07-30 - SSR-safe responsive toolkit for TypeScript. Breakpoints, container queries, fluid typography, and user preference hooks. Works across React, Vue, Svelte, Solid, Qwik, Preact, Angular, and Lit.
 
-* [Tura](https://github.com/Tura-AI/tura) ⭐ 668 | 🐛 4 | 🌐 Rust | 📅 2026-10-07 - Build agent that uses 80% less token and delivers better results.
+* [Tura](https://github.com/Tura-AI/tura) ⭐ 668 | 🐛 5 | 🌐 Rust | 📅 2026-10-07 - Build agent that uses 80% less token and delivers better results.
 
 ## TypeScript IDE
 
@@ -464,4 +464,4 @@ We welcome your contributions 🌺
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-28._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-29._
